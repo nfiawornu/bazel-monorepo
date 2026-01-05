@@ -1,0 +1,7 @@
+_main/projects/__init__.py 
+_main/projects/calculator/__init__.py 
+_main/projects/calculator/calculator.py C:/users/fiawo/personal/multi-language-bazel-monorepo/projects/calculator/calculator.py
+_main/projects/calculator/calculator_test.exe C:/users/fiawo/_bazel_fiawo/5djox4gj/execroot/_main/bazel-out/x64_windows-fastbuild/bin/projects/calculator/calculator_test.exe
+_main/projects/calculator/calculator_test.py C:/users/fiawo/personal/multi-language-bazel-monorepo/projects/calculator/calculator_test.py
+_main/projects/calculator/calculator_test.zip C:/users/fiawo/_bazel_fiawo/5djox4gj/execroot/_main/bazel-out/x64_windows-fastbuild/bin/projects/calculator/calculator_test.zip
+_repo_mapping C:/users/fiawo/_bazel_fiawo/5djox4gj/execroot/_main/bazel-out/x64_windows-fastbuild/bin/projects/calculator/calculator_test.exe.repo_mapping

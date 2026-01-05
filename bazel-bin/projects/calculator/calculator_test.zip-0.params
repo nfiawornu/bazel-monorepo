@@ -1,0 +1,8 @@
+__main__.py=bazel-out/x64_windows-fastbuild/bin/projects/calculator/calculator_test.temp
+__init__.py=
+runfiles/_main/__init__.py=
+runfiles/_main/projects/calculator/__init__.py=
+runfiles/_main/projects/__init__.py=
+runfiles/_main/projects/calculator/calculator.py=projects/calculator/calculator.py
+runfiles/_main/projects/calculator/calculator_test.py=projects/calculator/calculator_test.py
+runfiles/_repo_mapping=bazel-out/x64_windows-fastbuild/bin/projects/calculator/calculator_test.zip.repo_mapping

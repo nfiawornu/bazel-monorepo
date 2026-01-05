@@ -1,0 +1,16 @@
+Executing tests from //projects/calculator:calculator_test
+-----------------------------------------------------------------------------
+F
+======================================================================
+FAIL: test_sum (__main__.TestSum.test_sum)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fiawo\AppData\Local\Temp\Bazel.runfiles_iw6p8z0q\runfiles\_main\projects\calculator\calculator_test.py", line 7, in test_sum
+    self.assertEqual(calculator.add(1,2),4)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3 != 4
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (failures=1)
